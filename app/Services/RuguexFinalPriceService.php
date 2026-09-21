@@ -66,6 +66,14 @@ class RuguexFinalPriceService
         foreach ($skus->chunk(80) as $chunk) {
             $cacheKey = 'ruguex_final_prices_skus_' . md5($chunk->implode(','));
 
+            $cachedProducts = Cache::get($cacheKey);
+
+            if (is_array($cachedProducts)) {
+                $allProducts = array_merge($allProducts, $cachedProducts);
+
+                continue;
+            }
+
             try {
                 $response = Http::acceptJson()
                     ->timeout(12)
