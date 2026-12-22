@@ -227,6 +227,7 @@
         if (window.hbspt && window.hbspt.forms && window.hbspt.forms.create) {
           window.hbspt.forms.create({
             portalId: formRoot.dataset.portalId,
+            onFormSubmitted: window.RgxHubspotLead.createCallback(formRoot.dataset.formId),
             formId: formRoot.dataset.formId,
             target: '#hs-form-mono-g'
           });

@@ -740,6 +740,7 @@
 
       window.hbspt.forms.create({
         portalId: formRoot.dataset.portalId,
+        onFormSubmitted: window.RgxHubspotLead.createCallback(formRoot.dataset.formId),
         formId: formRoot.dataset.formId,
         target: '[data-hs-forms-root="true"]'
       });

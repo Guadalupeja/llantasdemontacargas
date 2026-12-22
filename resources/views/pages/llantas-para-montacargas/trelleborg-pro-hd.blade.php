@@ -559,6 +559,7 @@
 
       window.hbspt.forms.create({
         portalId,
+        onFormSubmitted: window.RgxHubspotLead.createCallback(formId),
         formId,
         target: '[data-hs-form-container]'
       });

@@ -13,6 +13,8 @@
   <link rel="preconnect" href="https://www.google-analytics.com" crossorigin>
   <link rel="dns-prefetch" href="//www.google-analytics.com">
 
+  @include('partials.rgx-hubspot-lead')
+
   {{-- DataLayer inicial --}}
   <script>
     window.dataLayer = window.dataLayer || [];

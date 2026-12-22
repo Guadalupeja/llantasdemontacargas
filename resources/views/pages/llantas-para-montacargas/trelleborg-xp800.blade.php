@@ -814,6 +814,7 @@
 
       window.hbspt.forms.create({
         portalId: container.dataset.portalId,
+        onFormSubmitted: window.RgxHubspotLead.createCallback(container.dataset.formId),
         formId: container.dataset.formId,
         target: '#hs-form-container'
       });

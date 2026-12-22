@@ -684,6 +684,7 @@
       if (window.hbspt?.forms?.create) {
         window.hbspt.forms.create({
           portalId: target.dataset.portalId,
+          onFormSubmitted: window.RgxHubspotLead.createCallback(target.dataset.formId),
           formId: target.dataset.formId,
           target: '#hs-form-target'
         });

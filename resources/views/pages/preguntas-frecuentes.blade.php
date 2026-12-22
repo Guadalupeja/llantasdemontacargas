@@ -292,6 +292,7 @@
                 if (window.hbspt && hbspt.forms && hbspt.forms.create) {
                   hbspt.forms.create({
                     portalId: "7547674",
+                    onFormSubmitted: window.RgxHubspotLead.createCallback("26f426a7-e620-42df-98a3-43e10a899b6c"),
                     formId: "26f426a7-e620-42df-98a3-43e10a899b6c"
                   });
                 }

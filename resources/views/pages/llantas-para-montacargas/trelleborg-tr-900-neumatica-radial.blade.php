@@ -753,6 +753,7 @@
                     container.dataset.loaded = '1';
                     window.hbspt.forms.create({
                       portalId: "7547674",
+                      onFormSubmitted: window.RgxHubspotLead.createCallback("26f426a7-e620-42df-98a3-43e10a899b6c"),
                       formId: "26f426a7-e620-42df-98a3-43e10a899b6c",
                       target: "#hs-form-tr900"
                     });

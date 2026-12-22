@@ -823,6 +823,7 @@
                     root.dataset.formRendered = '1';
                     hbspt.forms.create({
                       portalId: root.dataset.portalId,
+                      onFormSubmitted: window.RgxHubspotLead.createCallback(root.dataset.formId),
                       formId: root.dataset.formId,
                       target: '[data-hs-forms-root="true"]'
                     });
